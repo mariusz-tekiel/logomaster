@@ -1,0 +1,1 @@
+{"version":2,"defects":{"SmokeRenderTest::testHomeRenders":5},"times":{"InquiryServiceTest::testSubmitOk":0.011,"InquiryServiceTest::testSubmitCsrfFail":0,"SmokeRenderTest::testHomeRenders":0.014,"ValidationTest::testEscape":0,"ValidationTest::testValid":0,"ValidationTest::testInvalids":0.001}}
